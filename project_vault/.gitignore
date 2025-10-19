@@ -1,0 +1,28 @@
+# Eclipse / Java
+/.classpath
+/.project
+/.settings/
+/bin/
+/target/
+/out/
+
+# IntelliJ
+/.idea/
+/*.iml
+
+# Maven
+/target/
+
+# Tomcat / build artifacts
+/logs/
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE specific workspace
+*.log
+
+# Optional: IDE-specific files
+.vscode/
